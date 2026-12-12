@@ -1,0 +1,3 @@
+python-interpreter-path = ".venv/Scripts/python.exe"
+search-path = ["."]
+python-version = "3.11"
